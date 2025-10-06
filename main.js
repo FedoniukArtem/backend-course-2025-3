@@ -38,3 +38,4 @@ if (options.display) {
 if (options.output) {
   fs.writeFileSync(path.resolve(options.output), data);
 }
+
